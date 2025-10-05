@@ -1,0 +1,75 @@
+-------------------------------------------------------------------------------
+Test set: com.society.management.service.DashboardServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 1, Errors: 4, Skipped: 0, Time elapsed: 0.709 s <<< FAILURE! - in com.society.management.service.DashboardServiceTest
+testGetUtilityBillsDue  Time elapsed: 0.651 s  <<< ERROR!
+org.mockito.exceptions.misusing.UnnecessaryStubbingException: 
+
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:56)
+  2. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:57)
+  3. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:58)
+  4. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:59)
+  5. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:60)
+  6. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:61)
+  7. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:62)
+  8. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:63)
+  9. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:64)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+
+testGetTodaysBookings  Time elapsed: 0.019 s  <<< ERROR!
+org.mockito.exceptions.misusing.UnnecessaryStubbingException: 
+
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:56)
+  2. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:57)
+  3. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:58)
+  4. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:59)
+  5. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:60)
+  6. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:61)
+  7. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:62)
+  8. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:63)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+
+testGetOpenTickets  Time elapsed: 0.004 s  <<< ERROR!
+org.mockito.exceptions.misusing.UnnecessaryStubbingException: 
+
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:56)
+  2. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:57)
+  3. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:58)
+  4. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:59)
+  5. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:60)
+  6. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:61)
+  7. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:62)
+  8. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:63)
+  9. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:64)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+
+testGetDashboardStats  Time elapsed: 0.007 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <50000> but was: <50000.0>
+	at com.society.management.service.DashboardServiceTest.testGetDashboardStats(DashboardServiceTest.java:80)
+
+testGetPendingPayments  Time elapsed: 0.004 s  <<< ERROR!
+org.mockito.exceptions.misusing.UnnecessaryStubbingException: 
+
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:56)
+  2. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:57)
+  3. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:58)
+  4. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:59)
+  5. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:60)
+  6. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:61)
+  7. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:62)
+  8. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:63)
+  9. -> at com.society.management.service.DashboardServiceTest.setUp(DashboardServiceTest.java:64)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+
